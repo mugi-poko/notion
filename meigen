@@ -1,0 +1,14 @@
+quote365/
+
+├── index.html
+├── style.css
+├── script.js
+├── quotes.js（365日分）
+├── background/
+│   ├── spring.jpg
+│   ├── summer.jpg
+│   ├── autumn.jpg
+│   └── winter.jpg
+├── icon.png
+├── favicon.ico
+└── README（初心者向け設置手順）
